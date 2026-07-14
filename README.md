@@ -89,7 +89,7 @@ scripts/
     ├── fact_dim_customers.sql
     └── gold.fact_sales.sql
 
-
 ```
-
+ ---
+ AUTHOR **MOSTAFA ALALI**
 
