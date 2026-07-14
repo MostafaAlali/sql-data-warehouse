@@ -40,7 +40,6 @@ This project builds a fully automated ETL pipeline and data warehouse using a **
 - **Silver Layer** — Data cleansed and standardized: duplicates removed, invalid/missing values handled, data types corrected, columns enriched and normalized. Includes automated quality checks (nulls, duplicates, invalid ranges, unwanted whitespace).
 - **Gold Layer** — Business logic and aggregations applied, producing the final analytics-ready model for reporting and decision-making.
 
-Every layer includes **data lineage diagrams** and **data integration diagrams**, so anyone on the team can understand how data flows through the system without digging through code.
 
 ---
 
@@ -69,9 +68,8 @@ Every layer includes **data lineage diagrams** and **data integration diagrams**
 
 ## 🛠️ Tech Stack
 
-- SQL Server (T-SQL)
+- SQL Server
 - Stored Procedures for ETL orchestration
-- Draw.io / diagramming tools for data flow & integration diagrams
 - Git for version control
 
 ---
@@ -87,18 +85,11 @@ scripts/
 │   ├── ddl_silver.sql
 │   └── proc_load_silver.sql
 └── gold/
-    └── ddl_gold.sql
+    ├── fact.dim_product.sql
+    ├── fact_dim_customers.sql
+    └── gold.fact_sales.sql
 
-tests/
-└── quality_checks_silver.sql
 
-docs/
-├── data_flow_diagram.png
-└── data_integration_diagram.png
 ```
 
----
 
-## 🚀 Why This Project Matters
-
-This isn't just a script that moves data from A to B — it's a demonstration of how to **engineer a data platform the way a real production team would**: analyze before building, validate at every stage, document everything, and keep quality front and center. The result is a data warehouse the business can actually trust.
